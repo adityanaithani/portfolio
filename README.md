@@ -1,14 +1,24 @@
 # aditya
 
-My little corner of the internet. Inspired by austere CS professor homepages, "the old web", and personal sites I stumble across.
-Built with sveltekit, tailwindcss, vercel.
+my little corner of the internet! <sup>(i've always wanted to say this)</sup>
 
-## todo:
+portfolio/blog/gallery/extras -
+inspired by my lecture notes from college, raw html cs professor sites, and all the cool people making cool websites i stumble across :)
 
-- [ ] 'optimize' for SEO
+## stack
+
+sveltekit, tailwind, vercel.
+
+## todos:
+
 - [x] redesign blog UI (yeah i know)
 - [x] redesign projects page
 - [x] choose different set of fonts (mono/sans, no serif)
+- [ ] 'optimize' for SEO
 - [ ] rebuild blog tag pages / styling
-- [ ] rewrite/trim down existing blog articles
-- [ ] revise blog readability later down the road
+- [ ] revise blog readability
+- [ ] improve photo gallery (add individual view, captions)
+- [ ] secret blog
+- [ ] update homepage seasonal pictures, new body text
+- [ ] update projects page
+- [ ] add x and beli to socials
