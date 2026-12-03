@@ -8,7 +8,7 @@
   class="my-2 flex flex-row flex-wrap justify-start gap-x-3 gap-y-1 font-departure text-xl text-hwhite"
 >
   <a
-    class="duration-200 ease-out hover:text-lavender"
+    class="duration-200 ease-out hover:text-leaf"
     href="/"
     class:home={routeId === "/"}>home</a
   >
