@@ -133,18 +133,6 @@
       Excited about agent context systems, harnesses, memory, and AI in genome
       annotation.
     </p>
-    <!-- <span
-      >Even more previously:
-      <ul class="list-inside list-disc">
-        <li>Annotated bacteriophage genomes</li>
-        <li>Studied the fairness of AI vision models in medical imaging</li>
-        <li>Taught C for two years</li>
-        <li>Was a resident assistant for rambunctious first-years</li>
-        <li>
-          Studied CS, biology, and neuroscience at umass / amherst college
-        </li>
-      </ul>
-    </span> -->
     <p>
       When I'm not at a screen, you can find me
       <button
@@ -159,7 +147,7 @@
   </div>
 
   <div id="musicwidget" class="my-5">
-    <p class="mb-1 pb-1">
+    <p class="mb-0.5 pb-1">
       Favourite albums this
       <button
         id="periodCycle"
@@ -171,7 +159,7 @@
         {periods[periodIndex].label}
       </button>:
     </p>
-    <hr class="my-1 border-t-2 border-t-hwhite/5" />
+    <hr class="my-0.5 border-t-2 border-t-hwhite/5" />
 
     <div id="albumdisplay" class="flex flex-col gap-0.5 font-departure">
       {#each albums as album}
